@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <title>Car Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+      integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+
+    <script
+      src="https://code.jquery.com/jquery-1.12.4.min.js"
+      integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ="
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <header class="header-area">
+      <div class="navbar-area">
+        <nav class="site-navbar">
+          <a href="#home" class="site-logo">Drive Well Service {🚘}</a>
+
+          <div class="linsk flex">
+            <ul>
+              <li><a href="#">home</a></li>
+              <li><a href="#">about</a></li>
+              <li><a href="#">service</a></li>
+              <li><a href="#">contact</a></li>
+            </ul>
+
+            <div class="account">
+              <i class="fas fa-search"></i>
+              <i class="fas fa-phone-alt"> </i>
+              <span>Call : +91 8688151096</span>
+            </div>
+
+            <div class="nav-toggler">
+              <i class="fas fa-bars"></i>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <script>
+      const navToggler = document.querySelector(".nav-toggler");
+      const navMenu = document.querySelector(".site-navbar ul");
+      const navLinks = document.querySelectorAll(".site-navbar a");
+
+      allEventListners();
+
+      function allEventListners() {
+        navToggler.addEventListener("click", togglerClick);
+        navLinks.forEach((elem) =>
+          elem.addEventListener("click", navLinkClick)
+        );
+      }
+
+      function togglerClick() {
+        navToggler.classList.toggle("toggler-open");
+        navMenu.classList.toggle("open");
+      }
+    </script>
+
+    <section class="home top">
+      <div class="container">
+        <div class="circle"></div>
+        <div class="owl-carousel owl-theme">
+          <div class="item flex">
+            <div class="left mtop">
+              <h1>Car Repair And Maintenance</h1>
+              <p>
+                Car repair and maintenance refers to the upkeep of a vehicle to
+                keep it running smoothly. This may involve regular servicing,
+                inspections, oil changes, tire rotations, alignment checks, and
+                repairing any damages caused by wear and tear or accidents.
+                Generally, preventative maintenance is more cost-effective and
+                can extend the life of your car. It's important to choose a
+                reliable and experienced mechanic for proper car care.
+                #CarRepair #Maintenance #AutoCare.
+              </p>
+              <div class="button">
+                <button class="btn1">Read More</button>
+                <button class="btn2">Contact Us</button>
+              </div>
+            </div>
+            <div class="right mtop">
+              <img src="image/car.webp" alt="" />
+            </div>
+          </div>
+          <div class="item flex">
+            <div class="left mtop">
+              <h1>Car Repair And Maintenance</h1>
+              <p>
+                Car repair and maintenance refers to the upkeep of a vehicle to
+                keep it running smoothly. This may involve regular servicing,
+                inspections, oil changes, tire rotations, alignment checks, and
+                repairing any damages caused by wear and tear or accidents.
+                Generally, preventative maintenance is more cost-effective and
+                can extend the life of your car. It's important to choose a
+                reliable and experienced mechanic for proper car care.
+                #CarRepair #Maintenance #AutoCare.
+              </p>
+              <div class="button">
+                <button class="btn1">Read More</button>
+                <button class="btn2">Contact Us</button>
+              </div>
+            </div>
+            <div class="right mtop">
+              <img src="image/home.png" alt="" />
+            </div>
+          </div>
+          <div class="item flex">
+            <div class="left mtop">
+              <h1>Car Repair And Maintenance</h1>
+              <p>
+                Car repair and maintenance refers to the upkeep of a vehicle to
+                keep it running smoothly. This may involve regular servicing,
+                inspections, oil changes, tire rotations, alignment checks, and
+                repairing any damages caused by wear and tear or accidents.
+                Generally, preventative maintenance is more cost-effective and
+                can extend the life of your car. It's important to choose a
+                reliable and experienced mechanic for proper car care.
+                #CarRepair #Maintenance #AutoCare.
+              </p>
+              <div class="button">
+                <button class="btn1">Read More</button>
+                <button class="btn2">Contact Us</button>
+              </div>
+            </div>
+            <div class="right mtop">
+              <img src="image/Car-Maintenance.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js"></script>
+
+    <script>
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 10,
+        nav: false,
+        responsive: {
+          0: {
+            items: 1,
+          },
+          768: {
+            items: 1,
+          },
+          1000: {
+            items: 1,
+          },
+        },
+      });
+    </script>
+
+    <section class="services">
+      <div class="container">
+        <h2>Our Services</h2>
+
+        <div class="content grid mtop">
+          <div class="box">
+            <img src="image/s1.png" alt="" />
+            <h3>Basic Service</h3>
+            <ul>
+              <li>Every 5000 Kms / 3 Months</li>
+              <li>Takes 4 Hours</li>
+              <li>1 Month Warranty</li>
+              <li>Includes 9 Services</li>
+            </ul>
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+          <div class="box">
+            <img src="image/s2.png" alt="" />
+            <h3>High Performance AC Service</h3>
+            <ul>
+              <li>Takes 8 Hours</li>
+              <li>1 Month Warranty</li>
+              <li>Every 12 Months Recommended</li>
+            </ul>
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+          <div class="box">
+            <img src="image/s3.png" alt="" />
+            <h3>Wheel Care Services</h3>
+              <ul>
+                <li>Takes 4 Hours</li>
+                <li>Every 5000KmS Months </li>
+                <li>Alingnment & Balancing Included </li>
+                <li>Wheel Rotation Included</li>
+              </ul>
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+          <div class="box">
+            <img src="image/s4.png" alt="" />
+            <h3>360&deg; Deep Cleaning</h3>
+            <ul>
+              <li>Takes 6 Hours</li>
+              <li>Includes Dry and Polishing</li>
+              <li>Designed for Festivities</li>
+              <li>Includes Rubbing and Polishing</li>
+            </ul>
+            
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+          <div class="box">
+            <img src="image/s5.png" alt="" />
+            <h3>Full Body Dent Paint</h3>
+            <ul>
+              <li>2 Years Warranty Paint</li>
+              <li>Panel Rubbing & polishing</li>
+              <li>Removal Minor dent & Scratches</li>
+              <li>High Quality Dupont paint</li>
+            </ul>
+            
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+          <div class="box">
+            <img src="image/s6.png" alt="" />
+            <h3> Know Your Insurance</h3>
+            <ul>
+              <li>Accidental Denting</li>
+              <li>Fire Damage Assistance</li>
+              <li>Car Flood Damage</li>
+              <li>Windshield Replacement</li>
+            </ul>
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container flex">
+        <div class="circle"></div>
+        <div class="left top">
+          <img src="image/a.png" alt="" />
+        </div>
+        <div class="right top">
+          <h1>About Us</h1>
+          <p>
+            At Car Well Service, we take pride in being more than just a car garage –
+            we are your dedicated automotive partner committed to delivering
+            unparalleled service and expertise. With a passion for cars and a
+            commitment to excellence, we have become a trusted name in the
+            automotive industry.
+          </p>
+          <button class="btn2">Read More</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="services choose top">
+      <div class="container">
+        <h1>Why Choose Us</h1>
+
+        <div class="content grid mtop">
+          <div class="box">
+            <img src="image/w1.png" alt="" />
+            <h3>Expertise</h3>
+            <p>
+              Our team of highly skilled and certified technicians brings years
+              of experience and expertise to every job.
+            </p>
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+          <div class="box">
+            <img src="image/w2.png" alt="" />
+            <h3>Customer-Centric Approach</h3>
+            <p>
+              Your satisfaction is our priority. We believe in transparent
+              communication and ensuring you understand every aspect of the
+              service your vehicle receives.
+            </p>
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+          <div class="box">
+            <img src="image/w3.png" alt="" />
+            <h3>Wide Range of Services</h3>
+            <p>
+              From routine maintenance to complex repairs, we offer a
+              comprehensive suite of services to keep your vehicle running at
+              its best.
+            </p>
+            <a href="#"
+              >Read More <i class="fas fa-long-arrow-alt-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="customer top">
+      <div class="container">
+        <h1>Our Commitment:</h1>
+        <p>
+          We are committed to building lasting relationships with our customers
+          based on trust, reliability, and exceptional service. When you choose
+          Car Well Service, you're choosing a team dedicated to the longevity and
+          performance of your vehicle. Thank you for considering Car Well Service for
+          your automotive needs. We look forward to the opportunity to serve you
+          and your vehicle with the care and attention it deserves.
+        </p>
+
+        <div class="owl-carousel owl-theme mtop content">
+          <div class="item flex">
+            <div class="image">
+              <div class="img">
+                <img src="image/image_person.png" alt="" />
+              </div>
+            </div>
+            <div class="text">
+              <div class="heading flex1">
+                <div class="para">
+                  <h3>RUSHIKESH</h3>
+                  <h5>CUSTOMER</h5>
+                </div>
+                <div class="para">
+                  <i class="fas fa-quote-left"></i>
+                </div>
+              </div>
+              <p>
+                I recently had my car serviced at Car Well Service, and I am beyond
+                impressed with the level of service and expertise they
+                provided.The facility itself is clean, organized, and equipped
+                with the latest technology. It's clear that Car Well Service invests
+                in maintaining a top-notch workspace for their team, which
+                translates into quality service for customers. I highly
+                recommend Car Well Service to anyone in need of reliable and
+                professional car service. It's refreshing to find a garage that
+                prioritizes both the technical aspects of car repair and the
+                customer experience. I'll definitely be returning for all my
+                future automotive needs. Kudos to the team at Car Well Service for
+                setting a new standard in automotive service!
+              </p>
+            </div>
+          </div>
+          <div class="item flex">
+            <div class="image">
+              <div class="img">
+                <img src="image/images_persontwo.webp" alt="" />
+              </div>
+            </div>
+            <div class="text">
+              <div class="heading flex1">
+                <div class="para">
+                  <h3>ROHIT KUMAR</h3>
+                  <h5>CUSTOMER</h5>
+                </div>
+                <div class="para">
+                  <i class="fas fa-quote-left"></i>
+                </div>
+              </div>
+              <p>
+                The technicians at Car Well Service are true professionals. They
+                demonstrated a deep understanding of automotive systems and used
+                state-of-the-art diagnostic tools to identify and address the
+                issues with precision. My car is running better than ever,
+                thanks to their skillful work.
+              </p>
+            </div>
+          </div>
+          <div class="item flex">
+            <div class="image">
+              <div class="img">
+                <img src="image/image_personthird.webp" alt="" />
+              </div>
+            </div>
+            <div class="text">
+              <div class="heading flex1">
+                <div class="para">
+                  <h3>DINESH</h3>
+                  <h5>CUSTOMER</h5>
+                </div>
+                <div class="para">
+                  <i class="fas fa-quote-left"></i>
+                </div>
+              </div>
+              <p>
+                I recently discovered Car Well Service, and I'm thrilled to
+                have found such a gem in the world of automotive care. From my
+                initial inquiry to the completion of the service, the team at
+                Car Well Service exceeded my expectations. I brought in my car
+                for routine maintenance, and the process was seamless. The staff
+                was friendly, and the service was completed promptly. What
+                impressed me the most was their dedication to preventive care.
+                They took the time to educate me about potential issues that
+                could arise in the future and provided recommendations for
+                keeping my car in top condition.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 20,
+        nav: true,
+        dots: false,
+        navText: [
+          "<i class='far fa-chevron-left'></i>",
+          "<i class='far fa-chevron-right'></i>",
+        ],
+        responsive: {
+          512: {
+            items: 1,
+          },
+          768: {
+            items: 1,
+          },
+          1000: {
+            items: 1,
+          },
+        },
+      });
+    </script>
+
+    <section class="contact top">
+      <div class="container flex">
+        <div class="circle"></div>
+        <div class="left">
+          <h1>Get In Touch</h1>
+
+          <form>
+            <input type="text" placeholder="Your Name" />
+            <input type="text" placeholder="Your Email" />
+            <input type="text" placeholder="Your Phone" />
+            <textarea rows="5" cols="80">Message</textarea>
+            <button class="btn2">SEND</button>
+          </form>
+        </div>
+        <div class="right">
+          <div class="img">
+            <img src="image/contact.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container top">
+        <div class="content grid">
+          <div class="box flex">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Loaction</span>
+          </div>
+          <div class="box flex">
+            <i class="fa fa-phone-alt"></i>
+            <span>+91 8688151096</span>
+          </div>
+          <div class="box flex">
+            <i class="fa fa-envelope"></i>
+            <span>DriveWellService@gmail.com</span>
+          </div>
+          <div class="box flex">
+            <input type="text" placeholder="Your Email address" />
+            <i class="fas fa-long-arrow-alt-right"></i>
+          </div>
+        </div>
+
+        <div class="soical mtop">
+          <div class="logo">
+            <h1>Drive Well Service  {🚘}</h1>
+          </div>
+          <ul>
+            <li><i class="fab fa-facebook-f"></i></li>
+            <li><i class="fab fa-instagram"></i></li>
+            <li><i class="fab fa-twitter"></i></li>
+            <li><i class="fab fa-youtube"></i></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div class="legal">
+      <p>Copyright (c) 2024 Copyright Holder All Rights Reserved.</p>
+    </div>
+  </body>
+</html>
